@@ -1,0 +1,44 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+/* 整個網頁置中、預設關燈的淺灰色背景 */
+body {
+  text-align: center;
+  background-color: #dcdcdc;
+  color: #333333;
+  font-family: sans-serif;
+  padding-top: 30px;
+}
+
+/* 裝圖片的外框，設為 relative 讓裡面的按鈕可以對齊圖片角落 */
+.box {
+  position: relative;
+  width: 600px;
+  max-width: 95%;
+  margin: 20px auto;
+}
+
+/* 讓聖誕樹圖片自動縮放符合外框寬度 */
+#tree-img {
+  width: 100%;
+  display: block;
+}
+
+/* 透明按鈕：用百分比對齊圖片右上角的手繪開關 */
+#switch-btn {
+  position: absolute;
+  top: 4%;
+  right: 6.5%;
+  width: 12%;
+  height: 24%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* 滑鼠移到開關上時顯示虛線框，方便使用者知道這裡可以按 */
+#switch-btn:hover {
+  border: 2px dashed orange;
+}
