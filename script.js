@@ -14,7 +14,7 @@ switchBtn.addEventListener("click", function () {
     treeImg.src = "tree-on.png";
     document.body.style.backgroundColor = "#1c1f2b";
     document.body.style.color = "#fff6d6";
-    statusText.textContent = "目前狀態：開燈發亮中（點擊右上角 OFF 關燈）";
+    statusText.textContent = "目前狀態：開燈發光中（點擊右上角 OFF 關燈）";
   } else {
     // 原本是開燈 -> 變回關燈
     isOn = false;
