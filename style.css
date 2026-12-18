@@ -37,8 +37,3 @@ body {
   border: none;
   cursor: pointer;
 }
-
-/* 滑鼠移到開關上時顯示虛線框，方便使用者知道這裡可以按 */
-#switch-btn:hover {
-  border: 2px dashed orange;
-}
